@@ -1,7 +1,7 @@
 """
 BRVM MCP Server
 ===============
-The first MCP server for West Africa's regional stock exchange.
+An MCP server for West Africa's regional stock exchange.
 
 Exposes BRVM market data (quotes, indices, company info, top movers)
 to any MCP-compatible AI agent — Claude Desktop, ChatGPT, Cursor,

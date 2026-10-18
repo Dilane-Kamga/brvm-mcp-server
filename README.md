@@ -1,6 +1,6 @@
 # 🇨🇮 BRVM MCP Server
 
-**The first MCP server for West Africa's regional stock exchange.**
+**An MCP server for West Africa's regional stock exchange.**
 
 Connect any AI agent — Claude, ChatGPT, Cursor, Copilot, LangGraph — to live market data from the [BRVM](https://www.brvm.org/) (Bourse Régionale des Valeurs Mobilières), serving 8 UEMOA member states across West Africa.
 

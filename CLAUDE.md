@@ -2,7 +2,7 @@
 
 ## What this project is
 
-The **first MCP server for the BRVM** (Bourse Régionale des Valeurs Mobilières), the regional stock exchange of 8 West African UEMOA countries. It exposes live market data (quotes, indices, top movers, company info) to any MCP-compatible AI agent via the Model Context Protocol.
+An **MCP server for the BRVM** (Bourse Régionale des Valeurs Mobilières), the regional stock exchange of 8 West African UEMOA countries. It exposes live market data (quotes, indices, top movers, company info) to any MCP-compatible AI agent via the Model Context Protocol.
 
 Code quality, documentation and MCP best practices matter as much as functionality.
 
